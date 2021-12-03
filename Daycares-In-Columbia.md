@@ -1,0 +1,1 @@
+The best way to get your child to socialize with others, interacting with more adults, and developing a routine is by enrolling them in daycare. Pinebrook Montessori Kids Enrichment Center is one of the best [Daycares in Columbia](http://www.pinebrookdaycare.com/) and they ensure that while with them, children are safe, and guided towards discovering new learnings every day.
